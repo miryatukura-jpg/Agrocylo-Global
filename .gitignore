@@ -36,12 +36,10 @@ test-results/
 test_snapshots/
 
 # Environment
-.env*
 !.env.example
 !.env.testnet.example
 
 # IDEs
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -71,3 +69,4 @@ deployments/deployed-addresses.*.json
 # Scratch / working notes
 scratch/
 *.local.md
+config.bat
